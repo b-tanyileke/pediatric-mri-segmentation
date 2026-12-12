@@ -15,7 +15,7 @@ Dice measures overlap between predicted and annotated voxels. A score of 1 means
 | Cystic component (CC) | 18 | 0.427 | 0.427 |
 | Edema (ED) | 9 | 0.433 | **0.459** |
 
-The four-sequence model outlined the full tumor more consistently on average, but it missed edema entirely in two of nine positive cases. It also predicted edema in **14 of 43** subjects without annotated edema, compared with **8 of 43** for the three-sequence model. Reporting absent-region errors separately makes this trade-off visible.
+The four-sequence model achieved higher mean whole-tumor overlap, but it missed edema entirely in two of nine positive cases. It also predicted edema in **14 of 43** subjects without annotated edema, compared with **13 of 43** for the three-sequence model. Reporting absent-region errors separately makes this trade-off visible.
 
 ## Experiment design
 
@@ -32,3 +32,4 @@ Run `python compare.py` with Python 3.10+ to recompute the macro scores and abse
 ## Scope
 
 These are development results from a single validation split. The small number of edema cases makes that estimate particularly uncertain. No hidden test subjects were used. External validation would be needed to assess generalization. This graduate research project has no clinical deployment.
+
